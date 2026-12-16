@@ -1,0 +1,21 @@
+{
+  "name": "csc418-lab-midterm",
+  "version": "1.0.0",
+  "description": "Handly - assignment submission portal with automated testing (CSC418 DevOps lab midterm)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/run-tests.js",
+    "test:local": "node scripts/run-tests.js --no-send",
+    "receiver": "node scripts/receiver.js",
+    "defect": "node scripts/toggle-defect.js on",
+    "fix": "node scripts/toggle-defect.js off"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
